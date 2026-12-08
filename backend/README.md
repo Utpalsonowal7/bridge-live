@@ -63,7 +63,7 @@ Request a join token:
 
 The room limit is also configured on the LiveKit room, so the media server enforces capacity when participants actually connect. Participant identities and LiveKit room names are opaque UUID-based values; display names are passed separately for the call UI.
 
-This is the backend-only first phase. The browser call UI, overlap detection, captions, and translation will be added on top of these room and token endpoints.
+The browser client in `../frontend` uses these room and token endpoints to join LiveKit calls. Overlap detection, captions, and translation are planned follow-up milestones.
 
 Async route handlers throw `ApiError` values directly. Express 5 forwards rejected route promises to the central error handler, so there is no `asyncHandler` wrapper. ([Express error handling](https://expressjs.com/guide/error-handling/))
 

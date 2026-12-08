@@ -1,5 +1,5 @@
 # Bridge
 
-Bridge is a multilingual group-call app. The current milestone is its Express backend: it creates LiveKit call rooms, issues short-lived join tokens, reports room occupancy, and checks PostgreSQL and Redis health.
+Bridge is a multilingual group-call app. The first browser client can create or join a room and connect to a LiveKit voice/video call. The Express backend creates rooms, issues short-lived join tokens, reports room occupancy, and checks PostgreSQL and Redis health.
 
-See the [backend README](backend/README.md) for setup instructions, API routes, and the current backend scope.
+See the [backend README](backend/README.md) and [frontend README](frontend/README.md) for setup instructions and current project scope.
